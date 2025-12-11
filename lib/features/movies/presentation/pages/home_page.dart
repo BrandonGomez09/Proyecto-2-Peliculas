@@ -21,8 +21,6 @@ class _HomePageState extends State<HomePage> {
     });
   }
 
-  // La función devuelve un 'Future<bool?>' para que el widget
-  // sepa si el usuario confirmó (true) o canceló (false) la eliminación.
   Future<bool?> _showDeleteConfirmationDialog(BuildContext context, Movie movie) async {
     return showDialog<bool>(
       context: context,
